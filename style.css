@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f3e8d6;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #00754a;
+}
+
+nav a {
+    margin: 0 25px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    font-size: 16px;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #00754a;
+    transform: scale(1.2);
+}
+
+
+nav a:hover {
+    color: #00754a;
+}
+
+.header-buttons button {
+    margin-left: 15px;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #000;
+}
+
+.btn-outline:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-dark {
+    background: black;
+    color: white;
+    border: none;
+}
+
+.btn-dark:hover {
+    transform: translateY(-3px);
+    background: #333;
+}
+
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h4 {
+    color: #555;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: #444;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn-primary {
+    background: #00754a;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #005c3a;
+    transform: scale(1.05);
+}
+
+.social {
+    margin-top: 30px;
+}
+
+.social span {
+    margin-right: 15px;
+    cursor: pointer;
+    color: #555;
+    transition: 0.3s;
+}
+
+.social span:hover {
+    color: #00754a;
+    transform: scale(1.1);
+}
+
+
+
+.hero-img img {
+    width: 420px;
+    transition: 0.5s ease;
+}
+
+.hero-img img:hover {
+    transform: translateY(-10px) rotate(-3deg) scale(1.05);
+}
+
+.logo img {
+    width: 70px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.logo img:hover {
+    transform: scale(1.1);
+}
+
+.logo img {
+    width: 110px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
